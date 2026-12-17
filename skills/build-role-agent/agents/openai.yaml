@@ -1,0 +1,4 @@
+interface:
+  display_name: "岗位智能体搭建"
+  short_description: "把岗位要求与现有业务资料转成可配置、可测试、可交付的智能体"
+  default_prompt: "请使用 $build-role-agent，根据我的业务资料搭建岗位智能体，完成指令、知识库、实际配置、测试和员工说明。"
